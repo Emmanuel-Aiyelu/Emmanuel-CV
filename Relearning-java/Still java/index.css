@@ -1,0 +1,17 @@
+.section-1 {
+    background-color: #04047a;
+    color: antiquewhite;
+    padding: 30px 0 30px 40px;
+    max-width: 100%;
+    max-height: 70%;
+    display: inline-flex;
+  
+}
+
+.section-1first h1{
+    margin-top: 8rem;
+    font-size: 3.57rem;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
